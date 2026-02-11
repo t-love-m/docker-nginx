@@ -1,0 +1,24 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+nginx-output/
+*.tar
+*.tar.gz
+
+# Temp files
+tmp/
+temp/
+*.tmp
